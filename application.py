@@ -1,1 +1,1 @@
-1 print("some string")
+1 print("some string_new")
